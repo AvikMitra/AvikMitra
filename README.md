@@ -1,5 +1,3 @@
-<img src="https://avikmitra.github.io/img/avatar.png" width="128" align="right" alt="Pixel-art avatar of Avik Mitra">
-
 ### Avik Mitra
 
 I work on interpretable language understanding for robots, and on whether vision-language models use what they see.
