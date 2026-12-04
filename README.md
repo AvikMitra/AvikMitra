@@ -15,4 +15,4 @@ I completed an MSc in Artificial Intelligence at the University of Edinburgh in 
 
 #### MSc dissertation
 
-**First See, Then Answer: Separating video grounding from language priors, and getting the model to watch.** University of Edinburgh, 2026. Supervised by Dr Laura Sevilla-Lara.
+**First See, Then Answer: Separating video grounding from language priors, and getting the model to watch.** University of Edinburgh, 2026. Supervised by Dr Laura Sevilla-Lara. [Code](https://github.com/AvikMitra/first-see-then-answer-msc-diss-codebase)
