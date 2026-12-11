@@ -2,7 +2,7 @@
 
 I work on interpretable language understanding for robots, and on whether vision-language models use what they see.
 
-I completed an MSc in Artificial Intelligence at the University of Edinburgh in 2026, with Merit (70.1%). Before the MSc I spent 4 years as a researcher at TCS Research & Innovation in Bengaluru, building language and vision systems for robots. I am open to PhD positions.
+I completed an MSc in Artificial Intelligence at the University of Edinburgh in 2026, with Merit (70.1%). Before the MSc I spent 4 years as a researcher at TCS Research & Innovation in Bengaluru, building language and vision systems for robots. I am open to research roles.
 
 [Website](https://avikmitra.github.io) · [CV](https://avikmitra.github.io/files/Avik_Mitra_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/avikmitra1998/)
 
